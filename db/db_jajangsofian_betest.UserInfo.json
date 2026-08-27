@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "6a904d40dd6beefa798c2df7"
+  },
+  "userId": "USR003",
+  "fullName": "Kahfi al farabi",
+  "accountNumber": "10000003",
+  "emailAddress": "kaf@example.com",
+  "registrationNumber": "REG003",
+  "role": "USER",
+  "createdAt": {
+    "$date": "2026-08-27T14:44:16.053Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-27T14:44:16.053Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a90548af2476dcdde93cc67"
+  },
+  "userId": "USR004",
+  "fullName": "Mia Munawaroh",
+  "accountNumber": "10000004",
+  "emailAddress": "mm@example.com",
+  "registrationNumber": "REG004",
+  "role": "ADMIN",
+  "createdAt": {
+    "$date": "2026-08-27T15:15:22.035Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-27T15:15:22.035Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9055d9f2476dcdde93cc74"
+  },
+  "userId": "TEST002",
+  "fullName": "Testing 002",
+  "accountNumber": "10002",
+  "emailAddress": "test002@example.com",
+  "registrationNumber": "REG006",
+  "role": "USER",
+  "createdAt": {
+    "$date": "2026-08-27T15:20:57.886Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-27T15:20:57.886Z"
+  },
+  "__v": 0
+}]

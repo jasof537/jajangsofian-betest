@@ -1,0 +1,19 @@
+[{
+  "_id": {
+    "$oid": "6a904b87f74ce862a279f29c"
+  },
+  "accountId": "ACC001",
+  "userName": "edgard",
+  "password": "$2b$10$LLUoS2XX05KGSXRVF8gld.7e77MQ9umjNB5JNXgCI3KhdXB11fJRW",
+  "lastLoginDateTime": {
+    "$date": "2026-08-27T15:39:28.793Z"
+  },
+  "userId": "USR001",
+  "createdAt": {
+    "$date": "2026-08-27T14:36:55.395Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-27T15:39:28.793Z"
+  },
+  "__v": 0
+}]
