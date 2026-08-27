@@ -1,0 +1,1 @@
+test('JWT auth utility signs and verifies tokens',()=>{const {signToken,verifyToken}=require('../src/utils/jwt'); const token=signToken({userId:'u1'}); expect(verifyToken(token).userId).toBe('u1');});
